@@ -1002,6 +1002,66 @@ iPhone 5 or iPod Touch 5th generation styles (you can include your own file if y
 }
 }
 
+/* 1. Estilo SOLO para el título que va justo antes de una letra */
+div:has(> h1):has(+ div[style*="Comic Sans MS"]) h1,
+div:has(> h2):has(+ div[style*="Comic Sans MS"]) h2 {
+  max-width: 600px;
+  margin: 30px auto 0 auto;
+  padding: 18px 25px;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: 'Comic Sans MS', 'Trebuchet MS', sans-serif;
+  font-size: 24px;
+  color: #ffcccc;
+  background-color: rgba(45, 6, 6, 0.92);
+  border: 1px solid #8a1c1c;
+  border-bottom: 2px solid #a82424;
+  border-radius: 24px 24px 0 0; /* Esquinas superiores mucho más redondeadas */
+  box-shadow: inset 22px 0 30px -10px rgba(0, 0, 0, 0.9);
+  letter-spacing: 1.5px;
+}
+
+/* Clave de sol SOLO en ese título */
+div:has(> h1):has(+ div[style*="Comic Sans MS"]) h1::before,
+div:has(> h2):has(+ div[style*="Comic Sans MS"]) h2::before {
+  content: "\1D11E  ";
+  color: #ff8888;
+  font-size: 28px;
+}
+
+/* 2. Estilo de hoja de partitura para el cuadro de la letra */
+div:has(> h1) + div[style*="Comic Sans MS"],
+div:has(> h2) + div[style*="Comic Sans MS"] {
+  max-width: 600px;
+  margin: 0 auto 35px auto;
+  padding: 30px 30px 45px 30px;
+  box-sizing: border-box;
+  border-radius: 0 0 24px 24px; /* Esquinas inferiores mucho más redondeadas */
+  
+  background-color: rgba(28, 4, 4, 0.88);
+  border: 1px solid #8a1c1c;
+  border-top: none;
+  
+  box-shadow: 
+    0 15px 35px rgba(0, 0, 0, 0.8),
+    inset 22px 0 30px -10px rgba(0, 0, 0, 0.9);
+
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 26px;
+
+  /* 5 líneas de pentagrama en rojo carmesí sutil */
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(220, 60, 60, 0.30) 0px, rgba(220, 60, 60, 0.30) 1px, transparent 1px, transparent 3px,
+    rgba(220, 60, 60, 0.30) 3px, rgba(220, 60, 60, 0.30) 4px, transparent 4px, transparent 6px,
+    rgba(220, 60, 60, 0.30) 6px, rgba(220, 60, 60, 0.30) 7px, transparent 7px, transparent 9px,
+    rgba(220, 60, 60, 0.30) 9px, rgba(220, 60, 60, 0.30) 10px, transparent 10px, transparent 12px,
+    rgba(220, 60, 60, 0.30) 12px, rgba(220, 60, 60, 0.30) 13px, transparent 13px, transparent 26px
+  );
+  background-position: 0 28px;
+}
+
 /*
 PRINT STYLESHEET
 */
