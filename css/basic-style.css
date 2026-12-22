@@ -1063,6 +1063,142 @@ div:has(> h2) + div[style*="Comic Sans MS"] {
 }
 
 /*
+Comienzo buscador Pagefind
+*/
+  /* Contenedor principal en la columna izquierda */
+#buscador {
+  position: relative;
+  width: 230px;
+  display: inline-block;
+  vertical-align: middle;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+}
+
+#buscador,
+#buscador .pagefind-ui,
+#buscador .pagefind-ui__form {
+  height: 28px !important;
+  min-height: 28px !important;
+  max-height: 28px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Caja de texto blanca compacta */
+#buscador .pagefind-ui__search-input {
+  width: 100% !important;
+  height: 28px !important;
+  box-sizing: border-box !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  padding: 2px 26px 2px 28px !important;
+  font-size: 13px !important;
+  border: 1px solid #ef4444 !important;
+  border-radius: 3px !important;
+}
+
+/* Icono de lupa y botón limpiar */
+#buscador .pagefind-ui__form::before {
+  top: 7px !important;
+  left: 8px !important;
+  width: 14px !important;
+  height: 14px !important;
+  background-color: #333333 !important;
+}
+
+#buscador .pagefind-ui__search-clear {
+  background-color: transparent !important;
+  color: #333333 !important;
+  height: 26px !important;
+  top: 1px !important;
+  right: 4px !important;
+  padding: 0 5px !important;
+  font-size: 11px !important;
+}
+
+/* Panel desplegable alineado a la IZQUIERDA (se despliega hacia la derecha) */
+#buscador .pagefind-ui__drawer {
+  display: none !important;
+  position: absolute !important;
+  top: 34px !important;
+  left: 0 !important;
+  right: auto !important;
+  width: 420px !important;
+  max-height: 420px !important;
+  overflow-y: auto !important;
+  background: rgba(35, 4, 4, 0.97) !important; /* Granate oscuro a juego */
+  border: 1px solid #ef4444 !important; /* Borde rojo como tus cajas */
+  border-radius: 8px !important;
+  padding: 12px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.9) !important;
+  z-index: 9999 !important;
+  text-align: left !important;
+}
+
+/* Mostrar solo cuando hay resultados o mensaje */
+#buscador .pagefind-ui__drawer:has(.pagefind-ui__message),
+#buscador .pagefind-ui__drawer:has(.pagefind-ui__result) {
+  display: block !important;
+}
+
+/* Resultados individuales */
+#buscador .pagefind-ui__result {
+  padding: 10px 0 !important;
+  border-top: 1px solid rgba(239, 68, 68, 0.3) !important;
+}
+
+#buscador .pagefind-ui__result-link {
+  color: #facc15 !important; /* Amarillo dorado como tus títulos */
+  font-size: 14px !important;
+  font-weight: bold !important;
+  text-decoration: none !important;
+}
+
+#buscador .pagefind-ui__result-link:hover {
+  color: #38bdf8 !important; /* Cian al pasar el ratón */
+  text-decoration: underline !important;
+}
+
+#buscador .pagefind-ui__result-excerpt {
+  color: #f3f4f6 !important;
+  font-size: 12px !important;
+  line-height: 1.4 !important;
+  margin-top: 4px !important;
+}
+
+/* Resaltado de palabras buscadas */
+#buscador mark {
+  background-color: #facc15 !important;
+  color: #000000 !important;
+  padding: 0 3px !important;
+  border-radius: 2px !important;
+  font-weight: bold !important;
+}
+
+#buscador .pagefind-ui__message {
+  color: #fca5a5 !important;
+  font-size: 12px !important;
+  padding: 4px 0 8px 0 !important;
+}
+
+/* Ajuste en móviles centrado sin cortarse */
+@media (max-width: 600px) {
+  #buscador .pagefind-ui__drawer {
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+    width: 88vw !important;
+    max-width: 380px !important;
+    max-height: 60vh !important;
+    box-sizing: border-box !important;
+  }
+}
+/*
+Fin buscador Pagefind
+*/
+
+/*
 PRINT STYLESHEET
 */
 @media print {

@@ -20,7 +20,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes"/>
     <link rel="shortcut icon" href="//cdn.simplyred.es/images/favicon.ico" type="image/x-icon">
     <!-- CSS-->
-    
+    <link href="pagefind/pagefind-ui.css" rel="stylesheet">
     <link rel="stylesheet" href="css/basic-style.css">
     <!-- end CSS-->
     <!-- JS-->
@@ -57,10 +57,29 @@
         <div class="row">
           <div class="grid_3a">
             <div style="text-align: justify; background-color: rgba(84, 0, 1, 0.7); padding-left: 5px; padding-right: 5px; padding-bottom: 15px; border-radius:18px; border:groove #E0080F">
-			<!-- Begin HTML Searchbox Code -->
-              <div style="text-align: center"><form style="margin:10px 0px 10px 0px;" method="get" action="search2"> <input name="q" size="14" value="" type="text"> <button style="color: #fff; font-size:16px; font-weight: bold; border: #FF0000 2px solid; background-color: #FA8072"
-                  type="submit">Buscar</button>
-               </form></div>
+	
+              <div style="text-align: center"><!-- Contenedor del buscador Pagefind-->
+<div id="buscador"></div>
+
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    new PagefindUI({
+      element: "#buscador",
+      showSubResults: false,
+      showImages: false,
+      translations: {
+        placeholder: "Buscar en la web...",
+        clear_search: "✕",
+        load_more: "Ver más resultados",
+        zero_results: "Sin resultados para «[SEARCH_TERM]»",
+        many_results: "[COUNT] resultados encontrados",
+        one_result: "1 resultado encontrado",
+        searching: "Buscando..."
+      }
+    });
+  });
+</script></div>
 			   <!-- End HTML Searchbox Code -->
               <h1>
                 <center><b><font color="yellow">Mick Hucknall</font></b></center>
