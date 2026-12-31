@@ -60,12 +60,17 @@
 
 <div style="text-align: center; padding-top:10px"><!-- Contenedor del buscador Pagefind-->
 <div id="buscador" ></div>
-
-<script src="/pagefind/pagefind-ui.js"></script>
+<!-- 1. Ruta completa al archivo CSS -->
+<div id="buscador"></div>
+<!-- 2. Ruta completa al script JS -->
+<script src="https://web.simplyred.es/pagefind/pagefind-ui.js"></script>
 <script>
   window.addEventListener('DOMContentLoaded', () => {
     new PagefindUI({
       element: "#buscador",
+      // 3. Ruta completa a la carpeta pagefind con barra final
+      bundlePath: "https://web.simplyred.es/pagefind/",
+      baseUrl: "/",
       showSubResults: false,
       showImages: false,
       translations: {
@@ -80,6 +85,7 @@
     });
   });
 </script>
+
 </div>
 <!-- End HTML Searchbox Code -->
               <h1>
@@ -118,7 +124,7 @@
                 <center>
                   <h2><b><font color="yellow">VIDEOS <br>SIMPLY RED</font></b></h2>
                 </center>
-                <center><a href="videos"><img src="//cdn.simplyred.es/images/youtube.jpg" alt="videos Youtube" title="Simply Red videos Youtube"></a></center>
+                <div class="play2" style="text-align:center"><a href="videos"><img src="//cdn.simplyred.es/images/youtube.jpg" alt="videos Youtube" title="Simply Red videos Youtube"></a></div>
                 A lo larga de la extensa y exitosa vida musical de <b>Simply Red</b>, que se inició a mediados de la década de los 80 y que han continuado en este nuevo milenio hasta el día de hoy, son muchos los <a href="videos">videos</a> que hemos ido recopilando y podemos disfrutar ahora con la misma intensidad de siempre.              
             </div>
             <p></p>
@@ -138,7 +144,7 @@
       <div id="colophon" class="wrapper clearfix">
         <center> <a href="Biografia">Biografía</a> | <a href="discografia">Discografía</a> | <a href="videos">Videos y letras</a> | <a href="Grupo">Músicos y banda</a> | <a href="Enlaces">Enlaces de interés</a> </center>
       </div>
-      <div id="copyright" class="wrapper clearfix" style="color:#fff; font-size:11px; line-height:1.4em; text-align: center">simplyred.es ® is a registered trademark. All content © 2016-2026 by izugarria.<br>
+      <div id="copyright" class="wrapper clearfix" style="color:#fff; font-size:11px; line-height:1.4em; text-align: center">simplyred.es ® is a registered trademark. All content © 2016-2027 by izugarria.<br>
         Todos los contenidos del portal incluyendo, imágenes, vídeo, nombres, marcas y logos, son propiedad de sus respectivos dueños.</div>
     </div>
     <!-- #end div #main .wrapper -->

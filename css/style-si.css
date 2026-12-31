@@ -723,7 +723,33 @@ This is for mobile devices with a bit larger screens.
 @media only screen and (min-width: 290px) {
 .play a:hover {display:block; text-decoration: none; background-color:#BD1515;}
 }
+/* Regla general para los enlaces dentro de .play2 (afecta al texto) */
+.play2 a {
+  display: inline-block;
+  text-decoration: none;
+  line-height: normal; /* Asegura que el texto mantenga su separación natural */
+  margin-bottom: 15px; /* Espaciado opcional entre el texto y la imagen */
+}
 
+/* Regla ESPECÍFICA para el enlace que envuelve a la imagen */
+.play2 a:has(img) {
+  line-height: 0;
+  vertical-align: middle;
+}
+
+/* Comportamiento base de la imagen */
+.play2 a img {
+  display: block;
+  transition: filter 0.3s ease;  
+  background-color:#DB0909;
+}
+
+/* El efecto hover SOLO se aplica a la imagen */
+.play2 a:hover img {
+  filter: brightness(1.2) sepia(1) hue-rotate(-50deg) saturate(5);
+}
+
+}
 @media only screen and (min-width: 481px) {
 #banner{
 	float:left;
